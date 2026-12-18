@@ -1,4 +1,5 @@
 import pandas as pd 
+import geopandas as gpd
 
 def load_price_municip():
     price_municip = pd.read_excel("../data/raw/price_municipalities.xlsx", skiprows=2)
@@ -19,3 +20,7 @@ def load_fiscal_income():
 def load_ADI():
     ADI = pd.read_excel("../data/raw/ADI_municipalities.xlsx")
     return ADI
+
+def  load_distance():
+    distance = gpd.read_file("../data/raw/distance/distance.shp")
+    return distance
