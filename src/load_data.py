@@ -22,5 +22,5 @@ def load_ADI():
     return ADI
 
 def  load_distance():
-    distance = gpd.read_file("../data/raw/distance/distance.shp")
+    distance = gpd.read_file("../data/raw/distance/distance.shx")
     return distance
