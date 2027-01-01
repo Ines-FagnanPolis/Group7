@@ -1,2 +1,4 @@
 data/distance/distance.shp filter=lfs diff=lfs merge=lfs -text
 data/raw/distance/distance.shp filter=lfs diff=lfs merge=lfs -text
+data/raw/distance.dbf filter=lfs diff=lfs merge=lfs -text
+data/raw/distance/distance.dbf filter=lfs diff=lfs merge=lfs -text
